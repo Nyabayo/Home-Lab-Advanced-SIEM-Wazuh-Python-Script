@@ -1,0 +1,6 @@
+{
+    "timestamp": "2026-02-14TXX:XX:XXZ",
+    "threat_type": "malicious_ip",
+    "indicator": "src=192.168.4.25",
+    "log_entry": "CEF:0|Company|Wazuh|1.0|3003|Credential Dumping Attempt|8|dvc=192.168.1.50 src=192.168.4.25 dhost=server01 suser=jsmith msg=\"Credential dumping attempt detected on server01\" cs1Label=tool cs1=\"Mimikatz\" cs2Label=commandLine cs2=\"mimikatz.exe sekurlsa::logonpasswords\" act=blocked"
+}
